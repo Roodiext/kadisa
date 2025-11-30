@@ -197,7 +197,6 @@ export default function Home() {
                     key={String(item.id)} 
                     item={item} 
                     onAddToCart={handleAddToCart} 
-                    currentQuantity={cart.find(c => c.id === item.id)?.quantity ?? 0}
                   />
                 ))}
               </div>

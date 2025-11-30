@@ -27,7 +27,7 @@ export default function MenuCard({ item, onAddToCart, className = '' }: MenuCard
   const [showQuantityControl, setShowQuantityControl] = useState(false);
 
   const hasDiscount = item.discount !== undefined && item.discount > 0;
-  const discountedPrice = hasDiscount
+  const discountedPrice = hasDiscount && item.discount !== undefined
     ? Math.round(item.price * (1 - item.discount / 100))
     : item.price;
 
