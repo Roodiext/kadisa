@@ -72,7 +72,6 @@ function Footer() {
         {/* Bottom Footer */}
         <div className='flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-orange-100'>
           <p>© 2025 KADISA. All rights reserved.</p>
-          <p>Made with by VinoSus Dev & Roodiext Production</p>
           <div className='flex gap-4'>
             <a href="#" className='hover:text-white transition'>Privacy Policy</a>
             <a href="#" className='hover:text-white transition'>Terms of Service</a>
