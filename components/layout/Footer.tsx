@@ -35,16 +35,16 @@ function Footer() {
             <h4 className='font-bold text-lg mb-4'>Hubungi Kami</h4>
             <ul className='space-y-3 text-sm text-orange-100'>
               <li className='flex items-center gap-2'>
-                <Phone size={16} />
+                <Phone size={16} className='flex-shrink-0' />
                 <span>+62 812 3456 7890</span>
               </li>
               <li className='flex items-center gap-2'>
-                <Mail size={16} />
+                <Mail size={16} className='flex-shrink-0' />
                 <span>info@kadisa.id</span>
               </li>
-              <li className='flex items-center gap-2'>
-                <MapPin size={16} />
-                <span>Jl Rajawali No 123</span>
+              <li className='flex items-start gap-2'>
+                <MapPin size={16} className='flex-shrink-0 mt-0.5' />
+                <span>Jl. Adi Sucipto No.38, Kerten, Kec. Laweyan, Kota Surakarta, Jawa Tengah 57143</span>
               </li>
             </ul>
           </div>

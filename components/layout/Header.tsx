@@ -79,20 +79,21 @@ export default function Header({ cartCount, onCartClick, searchQuery = '', onSea
 
       {/* Floating Search Bar - Overlay di Hero Image */}
       <div
-        className={`fixed left-1/2 -translate-x-1/2 z-40 w-full max-w-2xl px-4 transition-all duration-300 ${
-          isSticky ? 'opacity-0 pointer-events-none -top-32' : 'opacity-100 top-34'
+        className={`fixed left-1/2 -translate-x-1/2 z-40 w-full px-3 sm:px-4 transition-all duration-300 ${
+          isSticky ? 'opacity-0 pointer-events-none -top-32' : 'opacity-100 top-20 sm:top-34'
         }`}
+        style={{ maxWidth: 'min(540px, calc(100vw - 2rem))' }}
       >
-        <div className="bg-white/95 backdrop-blur-md shadow-2xl rounded-2xl p-2 flex items-center gap-2">
-          <Search className="text-gray-400 ml-3" size={22} />
+        <div className="bg-white/95 backdrop-blur-md shadow-2xl rounded-xl sm:rounded-2xl p-1 sm:p-2 flex items-center gap-1 sm:gap-2">
+          <Search className="text-gray-400 ml-1.5 sm:ml-3 flex-shrink-0" size={18} />
           <input
             type="text"
-            placeholder="Cari makanan atau minuman favorit..."
+            placeholder="Cari makanan atau minuman..."
             value={searchQuery}
             onChange={(e) => onSearchChange?.(e.target.value)}
-            className="flex-1 py-3 px-2 bg-transparent focus:outline-none text-gray-700 placeholder:text-gray-400"
+            className="flex-1 py-2 sm:py-3 px-1 sm:px-2 bg-transparent focus:outline-none text-gray-700 placeholder:text-gray-400 text-xs sm:text-base min-w-0"
           />
-          <button className="bg-gradient-to-r from-orange-500 to-red-500 text-white px-6 py-3 rounded-xl font-semibold hover:shadow-lg transition-all">
+          <button className="bg-gradient-to-r from-orange-500 to-red-500 text-white px-3 sm:px-6 py-2 sm:py-3 rounded-lg sm:rounded-xl font-semibold hover:shadow-lg transition-all text-xs sm:text-base flex-shrink-0">
             Cari
           </button>
         </div>
